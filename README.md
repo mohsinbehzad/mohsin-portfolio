@@ -2,6 +2,10 @@
 
 My portfolio site. Next.js, TypeScript and Tailwind CSS, with no database.
 
+**Live site:** https://mohsinbehzad.vercel.app
+
+Every push to `main` updates the live site.
+
 ```bash
 npm install
 npm run dev      # http://localhost:3000
